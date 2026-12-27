@@ -12,6 +12,6 @@
     "test": "npm run build && node ../../conformance/differential/run_typescript.mjs"
   },
   "devDependencies": {
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   }
 }
